@@ -10,3 +10,5 @@ react-redux hace configuraciones que son dificiles de hacer a mano.
 Los middleware
 
 interceptan una accion.
+
+investigar sobre el thunk react para llamados asincronos.
