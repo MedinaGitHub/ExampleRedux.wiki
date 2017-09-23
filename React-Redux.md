@@ -7,3 +7,6 @@ nos ayuda a crear compoenntes funcionales (en vez de clases)
 react-redux hace configuraciones que son dificiles de hacer a mano.
 
 
+Los middleware
+
+interceptan una accion.
