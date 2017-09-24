@@ -13,4 +13,20 @@ interceptan una accion.
 
 investigar sobre el thunk react para llamados asincronos.
 
+$ yarn add redux-thunk@2.2.0
+$ yarn add axios
+
 combineReducers Funciona en el storage para manejarlo mejor
+
+Testing!
+$ yarn add enzyme react-addons-test-utils
+Usamos 2 librerias principales.
+Jest Framework de prueba hechos por los ingenieros de facebook
+
+se utiliza la funcion it('nombre de lo que provare') => expec(lafuncionqueprovare()).toBe(0) espero q me retorne un 0
+
+Enzyme
+Una libreria de testing que hace facil verificar, amnupular y recorrer lso componentes de React
+
+
+
