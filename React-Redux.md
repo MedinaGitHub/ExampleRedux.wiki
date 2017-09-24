@@ -12,3 +12,5 @@ Los middleware
 interceptan una accion.
 
 investigar sobre el thunk react para llamados asincronos.
+
+combineReducers Funciona en el storage para manejarlo mejor
