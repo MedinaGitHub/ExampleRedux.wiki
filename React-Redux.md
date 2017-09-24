@@ -30,3 +30,11 @@ Una libreria de testing que hace facil verificar, amnupular y recorrer lso compo
 
 
 
+3OPCIONES
+1) probar el componente representacional de forma aislada
+2)importar el store y pasarselo al componente conectado
+3) crear un mock del store y pasarselo al componente conectado.
+
+Importamos la libreria de Mocks
+yarn add redux-mock-store 
+
